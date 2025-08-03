@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JMG GLOBAL TRADE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #002244;
+      color: white;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1604852667985-b6f7d48740a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') 
+        no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .logo {
+      max-width: 250px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2rem;
+      color: #C9A23F;
+      margin-bottom: 20px;
+    }
+    .btn {
+      padding: 15px 30px;
+      background-color: #C9A23F;
+      color: #002244;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background-color: #b89036;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    section h2 {
+      color: #C9A23F;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .service {
+      background-color: #0d2a4d;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    input[type="submit"] {
+      background-color: #C9A23F;
+      color: #002244;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    input[type="submit"]:hover {
+      background-color: #b89036;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #01162c;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.4rem; }
+      .btn { padding: 10px 20px; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logotipo.png" alt="JMG Global Trade Logo" class="logo" />
+    <h1>EXCELÊNCIA E CONFIANÇA NO COMÉRCIO EXTERIOR</h1>
+    <a href="#contato"><button class="btn">Solicite um Orçamento</button></a>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre a JMG GLOBAL TRADE</h2>
+    <p>A JMG GLOBAL TRADE é uma empresa especializada em comércio exterior, oferecendo soluções completas em importação, exportação, desembaraço aduaneiro e transporte internacional. Nosso compromisso é proporcionar segurança, eficiência e transparência em todas as etapas do processo logístico.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="services-grid">
+      <div class="service">
+        <h3>Desembaraço Aduaneiro</h3>
+        <p>Processos ágeis e seguros para importação e exportação.</p>
+      </div>
+      <div class="service">
+        <h3>Habilitação de RADAR</h3>
+        <p>Assessoria completa para empresas que desejam operar no comércio exterior.</p>
+      </div>
+      <div class="service">
+        <h3>Consultoria em Comércio Exterior</h3>
+        <p>Planejamento estratégico e suporte técnico especializado.</p>
+      </div>
+      <div class="service">
+        <h3>Agenciamento de Cargas</h3>
+        <p>Transporte internacional aéreo, marítimo e rodoviário com rastreamento.</p>
+      </div>
+      <div class="service">
+        <h3>Importação e Exportação</h3>
+        <p>Atuação com diversos segmentos, como vinhos, alimentos e produtos naturais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Entre em contato conosco para solicitar um orçamento ou tirar dúvidas.</p>
+    <form action="#" method="post">
+      <input type="text" name="nome" placeholder="Seu nome" required />
+      <input type="email" name="email" placeholder="Seu e-mail" required />
+      <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+      <input type="submit" value="Enviar" />
+    </form>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.398223137254!2d-46.65657212481446!3d-23.589667878785872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c1dfc18a1f%3A0x92f061c9be7a4ff5!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1691712030768!5m2!1spt-BR!2sbr" allowfullscreen></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 JMG GLOBAL TRADE. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
